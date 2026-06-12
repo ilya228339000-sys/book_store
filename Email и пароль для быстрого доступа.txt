@@ -1,0 +1,12 @@
+Сотрудник
+volkov@bookstore.ru
+$2a$11$BkajqnrdXvF64.v3IdQGpOSVM6eOwBdtBFnk3ZUIv9AK29Zu4VkIa
+
+Клиент
+iliasmirnov@gmail.com
+smirnoV1!
+
+Для запуска
+1. Восстановить БД: psql -h localhost -p 5435 -U postgres -f "База данных\ShopBooksNew.sql"
+2. Открыть Приложение\BookstoreApp\BookstoreApp.slnx в Visual Studio 2022
+3. Собрать и запустить (F5)
